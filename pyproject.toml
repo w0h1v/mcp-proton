@@ -38,7 +38,7 @@ dev = [
   "pymap>=0.36",
   "aiosmtpd>=1.4",
   "ruff>=0.17,<0.18",  # pinned minor: lint rules change between releases
-  "mypy>=2.4,<2.5",
+  "mypy>=2.4,<2.6",
 ]
 
 docs = [
